@@ -8,6 +8,7 @@ import { initAsciiReveal } from './ascii-reveal.js';
 import { initMagicCursor } from './magic-cursor.js';
 import { initNeonBorder } from './neon-border.js';
 import { initVortexDust } from './vortex-dust.js';
+import { initPixelRunGame } from './pixel-run-game.js';
 import { SKILLS, SKILL_CATEGORIES, PROJECTS, EXPERIENCES, ACHIEVEMENTS } from './data.js';
 const profileImg = './saminathan-profile.png';
 
@@ -132,6 +133,22 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // 7. Render Achievements
   renderAchievements();
+
+  // 8. Initialize Originkit Pixel Run Game in Contact Section
+  const pixelRunHost = document.getElementById('pixel-run-game');
+  if (pixelRunHost) {
+    initPixelRunGame(pixelRunHost, {
+      background: "#0A5930",
+      ink: "#FFF8F8",
+      startSpeed: 420,
+      maxSpeed: 980,
+      gravity: 4780,
+      jump: 1480,
+      showHud: true,
+      attract: true,
+      farDashSpeed: 100,
+    });
+  }
 });
 
 // Render Skills Component

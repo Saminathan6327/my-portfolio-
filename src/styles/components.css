@@ -935,6 +935,99 @@
   to { transform: translateX(0); opacity: 1; }
 }
 
+/* Pixel Run Game (Originkit Interactive Showcase) */
+.pixel-game-section {
+  margin-top: 3.5rem;
+  width: 100%;
+}
+
+.pixel-game-card {
+  position: relative;
+  background: #0A5930;
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 12px 36px -10px rgba(10, 89, 48, 0.45);
+  transition: border-color var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.pixel-game-card:hover {
+  border-color: rgba(16, 185, 129, 0.65);
+  box-shadow: 0 16px 42px -8px rgba(16, 185, 129, 0.3);
+}
+
+.pixel-game-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.65rem 1.25rem;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.pixel-game-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #10b981;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+.pixel-game-status-dot {
+  width: 7px;
+  height: 7px;
+  background: #10b981;
+  border-radius: 50%;
+  box-shadow: 0 0 8px #10b981;
+  animation: pulse-dot 2s infinite ease-in-out;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.85); }
+}
+
+.pixel-game-instruction {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.pixel-badge-key {
+  padding: 0.15rem 0.45rem;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 4px;
+  color: var(--text-primary);
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.pixel-run-canvas-host {
+  position: relative;
+  width: 100%;
+  height: 240px;
+  min-height: 160px;
+}
+
+@media (max-width: 640px) {
+  .pixel-game-header {
+    flex-direction: column;
+    gap: 0.35rem;
+    align-items: flex-start;
+  }
+  .pixel-run-canvas-host {
+    height: 180px;
+  }
+}
+
 /* Footer */
 .footer {
   padding: 3rem 0;
