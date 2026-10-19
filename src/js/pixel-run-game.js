@@ -1,5 +1,4 @@
 /**
- * Pixel Run Game — Originkit Component Port for Vanilla JS
  * Fast-paced retro pixel runner minigame with parallax scrolling,
  * procedural obstacles, attract mode, and score tracking.
  */
@@ -48,7 +47,7 @@ function hslToRgb(h, s, l) {
   else if (hh < 180) [r, g, b] = [0, c, x];
   else if (hh < 240) [r, g, b] = [0, x, c];
   else if (hh < 300) [r, g, b] = [x, 0, c];
-  else [r, g, b] = [c, 0, x];
+  else[r, g, b] = [c, 0, x];
   return [
     Math.round((r + m) * 255),
     Math.round((g + m) * 255),
