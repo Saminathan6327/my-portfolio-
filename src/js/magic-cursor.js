@@ -19,6 +19,13 @@ function angleDelta(from, to) {
 }
 
 export function initMagicCursor(options = {}) {
+  // Do not replace the cursor on touch / coarse-pointer mobile devices
+  if (typeof window !== "undefined" && window.matchMedia) {
+    if (window.matchMedia("(pointer: coarse)").matches || window.matchMedia("(hover: none)").matches) {
+      return () => {};
+    }
+  }
+
   const defaults = {
     fillColor: "#16E263",
     cursorSize: 14,

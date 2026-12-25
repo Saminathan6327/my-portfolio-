@@ -75,6 +75,8 @@ html {
   scroll-behavior: smooth;
   font-size: 16px;
   -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 body {
@@ -82,11 +84,16 @@ body {
   background-color: var(--bg-primary);
   color: var(--text-primary);
   line-height: 1.55;
-  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
   min-height: 100vh;
   transition: background-color var(--transition-normal), color var(--transition-normal);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+img, picture, video, canvas, svg {
+  max-width: 100%;
 }
 
 p {
@@ -139,7 +146,13 @@ h1, h2, h3, h4, h5, h6 {
   width: 100%;
   max-width: 1240px;
   margin: 0 auto;
-  padding: 0 1.5rem;
+  padding: 0 1rem;
+}
+
+@media (min-width: 480px) {
+  .container {
+    padding: 0 1.5rem;
+  }
 }
 
 @media (min-width: 768px) {
@@ -150,7 +163,8 @@ h1, h2, h3, h4, h5, h6 {
 
 section {
   position: relative;
-  padding: 5rem 0;
+  padding: 4rem 0;
+  overflow-x: clip;
 }
 
 @media (min-width: 768px) {
@@ -191,20 +205,15 @@ section {
 }
 
 .section-title {
-  font-size: 2.5rem;
+  font-size: clamp(2rem, 6vw, 3.5rem);
   font-weight: 800;
   letter-spacing: -0.04em;
-}
-
-@media (min-width: 768px) {
-  .section-title {
-    font-size: 3.5rem;
-  }
+  overflow-wrap: break-word;
 }
 
 /* Background Grid Pattern */
 .bg-grid-pattern {
-  position: absolute;
+  position: fixed;
   inset: 0;
   background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
                     linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
@@ -212,4 +221,9 @@ section {
   mask-image: radial-gradient(ellipse 70% 50% at 50% 0%, #000 70%, transparent 100%);
   pointer-events: none;
   z-index: 0;
+}
+
+[data-theme="light"] .bg-grid-pattern {
+  background-image: linear-gradient(to right, rgba(15, 23, 42, 0.045) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(15, 23, 42, 0.045) 1px, transparent 1px);
 }

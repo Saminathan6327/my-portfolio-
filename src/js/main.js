@@ -10,9 +10,15 @@ import { initNeonBorder } from './neon-border.js';
 import { initVortexDust } from './vortex-dust.js';
 import { initPixelRunGame } from './pixel-run-game.js';
 import { SKILLS, SKILL_CATEGORIES, PROJECTS, EXPERIENCES, ACHIEVEMENTS } from './data.js';
-const profileImg = './saminathan-profile.png';
+const profileImg = './saminathan-profile.webp';
 
 document.addEventListener('DOMContentLoaded', () => {
+  // 0. Dynamic Copyright Year
+  const yearEl = document.getElementById('copyright-year');
+  if (yearEl) {
+    yearEl.textContent = String(new Date().getFullYear());
+  }
+
   // 1. Initialize Core Infrastructure & Physics Cursor
   initTheme();
   initNavigation();
@@ -82,13 +88,18 @@ document.addEventListener('DOMContentLoaded', () => {
     toggleBtn.addEventListener('click', (e) => {
       e.stopPropagation();
       asciiActive = !asciiActive;
+      toggleBtn.setAttribute('aria-pressed', String(asciiActive));
       if (asciiActive) {
         asciiCanvas.style.opacity = '1';
-        toggleBtn.innerHTML = `<span class="toggle-icon">📷</span>`;
+        toggleBtn.innerHTML = `<span class="toggle-icon" aria-hidden="true">📷</span>`;
+        toggleBtn.setAttribute('title', 'Switch to photo view');
+        toggleBtn.setAttribute('aria-label', 'Switch to photo portrait view');
         toggleBtn.style.borderColor = 'var(--accent-primary)';
       } else {
         asciiCanvas.style.opacity = '0';
-        toggleBtn.innerHTML = `<span class="toggle-icon">👾</span>`;
+        toggleBtn.innerHTML = `<span class="toggle-icon" aria-hidden="true">👾</span>`;
+        toggleBtn.setAttribute('title', 'Switch to ASCII view');
+        toggleBtn.setAttribute('aria-label', 'Switch to ASCII portrait view');
         toggleBtn.style.borderColor = 'rgba(16, 185, 129, 0.4)';
       }
     });
@@ -220,12 +231,13 @@ function renderProjects(threeProjectInstance, reactiveGridInstance) {
     if (stageDetailsContainer) {
       stageDetailsContainer.innerHTML = `
         <!-- Interactive Project Switcher Tabs -->
-        <div class="project-selector-tabs" style="display: flex; gap: 0.5rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
+        <div class="project-selector-tabs">
           ${PROJECTS.map((proj, i) => `
-            <button 
-              class="stage-tab-btn ${i === index ? 'active' : ''}" 
+            <button
+              type="button"
+              class="stage-tab-btn ${i === index ? 'active' : ''}"
               data-index="${i}"
-              style="padding: 0.45rem 0.85rem; border-radius: var(--radius-md); font-family: var(--font-mono); font-size: 0.78rem; cursor: pointer; transition: all 0.25s ease; border: 1px solid ${i === index ? 'var(--accent-primary)' : 'var(--border-color)'}; background: ${i === index ? 'rgba(16, 185, 129, 0.18)' : 'rgba(255, 255, 255, 0.03)'}; color: ${i === index ? 'var(--accent-primary)' : 'var(--text-secondary)'}; font-weight: 600;"
+              aria-pressed="${i === index ? 'true' : 'false'}"
             >
               0${i + 1}. ${proj.title}
             </button>
@@ -233,8 +245,8 @@ function renderProjects(threeProjectInstance, reactiveGridInstance) {
         </div>
 
         <div class="section-tag">${project.subtitle}</div>
-        <h3 style="font-size: 2.25rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-primary);">${project.title}</h3>
-        <p style="color: var(--text-secondary); margin-bottom: 1.5rem; font-size: 1.05rem; line-height: 1.6;">${project.description}</p>
+        <h3 class="project-stage-title">${project.title}</h3>
+        <p style="color: var(--text-secondary); margin-bottom: 1.5rem; font-size: 1.02rem; line-height: 1.6;">${project.description}</p>
         
         <ul style="margin-bottom: 2rem; padding-left: 1.2rem; color: var(--text-secondary);">
           ${project.highlights.map(h => `<li style="margin-bottom: 0.5rem; line-height: 1.5;">${h}</li>`).join('')}
@@ -244,10 +256,10 @@ function renderProjects(threeProjectInstance, reactiveGridInstance) {
           ${project.tags.map(t => `<span class="project-tag">${t}</span>`).join('')}
         </div>
 
-        <div style="display: flex; gap: 1rem; margin-top: 2rem;">
-          <a href="${project.github}" target="_blank" class="btn btn-primary">
+        <div style="display: flex; gap: 1rem; margin-top: 2rem; flex-wrap: wrap;">
+          <a href="${project.github}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
             View on GitHub
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
           </a>
         </div>
       `;

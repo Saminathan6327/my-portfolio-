@@ -33,7 +33,7 @@ export const TERMINAL_COMMANDS = {
 </div>`,
 
   resume: `Saminathan M — Official PDF Resume:
-View PDF:     <a href="./Saminathan_M_Resume.pdf" target="_blank" class="terminal-link">Open PDF in Browser</a>
+View PDF:     <a href="./Saminathan_M_Resume.pdf" target="_blank" rel="noopener noreferrer" class="terminal-link">Open PDF in Browser</a>
 Download PDF: <a href="./Saminathan_M_Resume.pdf" download="Saminathan_M_Resume.pdf" class="terminal-link">Download Resume File</a>`,
 
   me: `Saminathan M — AI & Data Science Undergraduate (SRMIST) & ML Intern
@@ -113,7 +113,6 @@ export const PROJECTS = [
     description: "Developed an end-to-end data pipeline designed to identify and track at-risk students for Non-Governmental Organizations.",
     tags: ["SQL", "R", "Python", "Pandas", "ETL Pipelines", "Data Analytics"],
     github: "https://github.com/Saminathan6327",
-    demo: "#",
     highlights: [
       "Developed an end-to-end data pipeline designed to identify and track at-risk students for Non-Governmental Organizations.",
       "Processed comprehensive multi-variable student datasets, optimizing query runtime and delivering automated, actionable visual reports for stakeholders to improve outreach targeting."
@@ -130,7 +129,6 @@ export const PROJECTS = [
     description: "Architected a Zero-Trust machine learning pipeline implementing continuous verification, role-based access controls (RBAC), and mutual TLS (mTLS) for microservice-to-model communications.",
     tags: ["Python", "FastAPI", "Scikit-Learn", "Docker", "JWT", "Cryptography", "Zero-Trust"],
     github: "https://github.com/Saminathan6327",
-    demo: "#",
     highlights: [
       "Architected a Zero-Trust machine learning pipeline implementing continuous verification, role-based access controls (RBAC), and mutual TLS (mTLS) for microservice-to-model communications.",
       "Implemented real-time inference guardrails and input anomaly detection algorithms to sanitize payloads, mitigating adversarial injection attacks and data poisoning with 99% validation accuracy."
@@ -147,7 +145,6 @@ export const PROJECTS = [
     description: "A Retrieval-Augmented Generation (RAG) chatbot built with Python, Google Gemini LLM, and Pinecone vector database for document search and context-grounded Q&A.",
     tags: ["RAG", "Python", "Google Gemini", "Pinecone", "Vector Search"],
     github: "https://github.com/Saminathan6327",
-    demo: "#",
     highlights: [
       "Integrated Google Gemini AI model for high-accuracy contextual response generation.",
       "Engineered vector embedding index pipelines using Pinecone for instant document retrieval.",

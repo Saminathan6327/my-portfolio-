@@ -5,21 +5,34 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Saminathan M — AI & Data Science Specialist</title>
+  <title>Saminathan M — AI &amp; Data Science Specialist</title>
   <meta name="description"
-    content="Portfolio of Saminathan M, AI & Data Science undergraduate (SRMIST Tiruchirappalli) and Machine Learning Intern specializing in ML pipelines, deep learning (NLP/CV), and full-stack engineering." />
+    content="Portfolio of Saminathan M, AI &amp; Data Science undergraduate (SRMIST Tiruchirappalli) and Machine Learning Intern specializing in ML pipelines, deep learning (NLP/CV), and full-stack engineering." />
   <meta name="keywords"
-    content="Saminathan M, AI & Data Science, Machine Learning Intern, SRMIST, TensorFlow, Python, Data Pipelines, Accent Techno Soft, Zero-Trust AI" />
+    content="Saminathan M, AI &amp; Data Science, Machine Learning Intern, SRMIST, TensorFlow, Python, Data Pipelines, Accent Techno Soft, Zero-Trust AI" />
   <meta name="author" content="Saminathan M" />
+  <meta name="theme-color" content="#09090b" />
 
   <!-- Open Graph / Social Media -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Saminathan M — AI & Data Science Specialist" />
+  <meta property="og:url" content="https://saminathan6327.github.io/my-portfolio-/" />
+  <meta property="og:title" content="Saminathan M — AI &amp; Data Science Specialist" />
   <meta property="og:description"
     content="Turning complex data into direction. Explore AI/ML pipelines, deep learning models, and interactive project showcases." />
   <meta property="og:image" content="https://saminathan6327.github.io/my-portfolio-/saminathan-profile.png" />
 
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Saminathan M — AI &amp; Data Science Specialist" />
+  <meta name="twitter:description"
+    content="Turning complex data into direction. Explore AI/ML pipelines, deep learning models, and interactive project showcases." />
+  <meta name="twitter:image" content="https://saminathan6327.github.io/my-portfolio-/saminathan-profile.png" />
+
+  <!-- Favicons -->
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png" />
+  <link rel="icon" href="./favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
 
   <!-- CSS Stylesheets -->
   <link rel="stylesheet" href="/src/styles/main.css" />
@@ -35,7 +48,7 @@
   <header>
     <nav class="navbar">
       <div class="container navbar-container">
-        <a href="#home" class="nav-brand">
+        <a href="#home" class="nav-brand" aria-label="Saminathan M — Back to top">
           <div class="nav-brand-logo">
             <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -67,10 +80,10 @@
             <!-- Theme icon injected by JS -->
           </button>
 
-          <a href="./Saminathan_M_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline"
-            style="padding: 0.45rem 0.9rem; font-size: 0.8125rem; display: inline-flex; align-items: center; gap: 0.35rem;">
+          <a href="./Saminathan_M_Resume.pdf" target="_blank" rel="noopener noreferrer"
+            class="btn btn-outline nav-resume-btn">
             <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
-              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/>
               <polyline points="14 2 14 8 20 8"/>
             </svg>
@@ -78,9 +91,9 @@
           </a>
 
           <button id="mobile-toggle" class="icon-btn mobile-toggle" aria-label="Open navigation menu"
-            aria-expanded="false">
+            aria-expanded="false" aria-controls="mobile-drawer">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M4 5h16" />
               <path d="M4 12h16" />
               <path d="M4 19h16" />
@@ -91,14 +104,26 @@
     </nav>
 
     <!-- Mobile Drawer -->
-    <div id="mobile-drawer" class="mobile-drawer">
+    <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true" aria-label="Mobile navigation">
+      <div class="status-badge mobile-status-badge">
+        <span class="status-dot"></span>
+        <span>Available for Work</span>
+      </div>
       <a href="#home" class="nav-link">~/home</a>
       <a href="#about" class="nav-link">~/about</a>
       <a href="#skills" class="nav-link">~/skills</a>
       <a href="#projects" class="nav-link">~/projects</a>
       <a href="#experience" class="nav-link">~/experience</a>
       <a href="#contact" class="nav-link">~/contact</a>
-      <a href="./Saminathan_M_Resume.pdf" target="_blank" class="nav-link" style="color: var(--accent-primary);">📄 View Resume (PDF)</a>
+      <div class="mobile-drawer-actions">
+        <a href="./Saminathan_M_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-accent">
+          View Resume (PDF)
+        </a>
+        <a href="./Saminathan_M_Resume.pdf" download="Saminathan_M_Resume.pdf" class="btn btn-outline">
+          Download Resume PDF
+        </a>
+        <a href="mailto:saminathan6327@gmail.com" class="mobile-drawer-email">saminathan6327@gmail.com</a>
+      </div>
     </div>
   </header>
 
@@ -118,7 +143,7 @@
               pipelines, deep learning (NLP/CV), and full-stack development.
             </p>
 
-            <div class="hero-actions" style="margin-bottom: 2.5rem; display: flex; gap: 0.75rem; flex-wrap: wrap;">
+            <div class="hero-actions">
               <a href="#projects" class="btn btn-accent">
                 Explore Work
                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
@@ -220,14 +245,18 @@
           <!-- Left Column: Portrait & Key Roles -->
           <div class="about-col-left">
             <div class="portrait-card">
-              <img src="./saminathan-profile.png" alt="Saminathan M" class="portrait-img" id="portrait-photo-img" />
+              <picture class="portrait-picture">
+                <source srcset="./saminathan-profile.webp" type="image/webp" />
+                <img src="./saminathan-profile.png" alt="Portrait of Saminathan M" class="portrait-img"
+                  id="portrait-photo-img" width="682" height="1024" loading="eager" decoding="async" />
+              </picture>
               <canvas id="ascii-portrait-canvas" class="portrait-canvas-overlay"
                 aria-label="Saminathan M Interactive ASCII Portrait"></canvas>
               <div class="portrait-scanline"></div>
               <div class="portrait-mode-toggle">
-                <button id="toggle-portrait-mode" class="portrait-toggle-btn" title="Toggle Photo / ASCII view"
-                  aria-label="Toggle Photo / ASCII view">
-                  <span class="toggle-icon">👾</span>
+                <button id="toggle-portrait-mode" class="portrait-toggle-btn" title="Switch to ASCII view"
+                  aria-label="Switch to ASCII portrait view" aria-pressed="false">
+                  <span class="toggle-icon" aria-hidden="true">👾</span>
                 </button>
               </div>
             </div>
@@ -405,8 +434,8 @@
 
         <div class="contact-grid">
           <!-- Quick Info & Email Copy -->
-          <div>
-            <p style="font-size: 1.15rem; color: var(--text-secondary); margin-bottom: 2rem;">
+          <div class="contact-info-col">
+            <p style="font-size: 1.05rem; color: var(--text-secondary); margin-bottom: 2rem;">
               Whether you have an open AI/ML engineering role, a data pipeline challenge, or a collaborative research
               project, I'm always open to discussing new opportunities.
             </p>
@@ -415,13 +444,13 @@
               <div
                 style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.5rem; text-transform: uppercase;">
                 Direct Email</div>
-              <div style="display: flex; gap: 0.75rem; align-items: center;">
-                <a href="mailto:saminathan6327@gmail.com"
-                  style="font-family: var(--font-mono); font-size: 1.1rem; font-weight: 600; color: var(--accent-primary); text-decoration: underline; text-underline-offset: 4px;">saminathan6327@gmail.com</a>
-                <button id="copy-email-btn" data-email="saminathan6327@gmail.com" class="icon-btn"
+              <div class="contact-email-row">
+                <a href="mailto:saminathan6327@gmail.com" class="contact-email-link"
+                  aria-label="Send email to saminathan6327@gmail.com">saminathan6327@gmail.com</a>
+                <button id="copy-email-btn" type="button" data-email="saminathan6327@gmail.com" class="icon-btn"
                   aria-label="Copy email address" title="Copy email">
                   <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
-                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
                     <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
                   </svg>
@@ -433,13 +462,13 @@
               <div
                 style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.75rem; text-transform: uppercase;">
                 Social Networks</div>
-              <div style="display: flex; gap: 0.75rem;">
-                <a href="https://github.com/Saminathan6327" target="_blank" class="btn btn-outline"
-                  style="padding: 0.5rem 1rem;">
+              <div class="contact-social-row">
+                <a href="https://github.com/Saminathan6327" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-outline" style="padding: 0.5rem 1rem;">
                   GitHub
                 </a>
-                <a href="https://www.linkedin.com/in/sami-nathan6327/" target="_blank" class="btn btn-outline"
-                  style="padding: 0.5rem 1rem;">
+                <a href="https://www.linkedin.com/in/sami-nathan6327/" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-outline" style="padding: 0.5rem 1rem;">
                   LinkedIn
                 </a>
               </div>
@@ -448,28 +477,35 @@
 
           <!-- Glassmorphic Form -->
           <div class="contact-card">
-            <form id="contact-form">
+            <form id="contact-form" novalidate>
               <div class="form-group">
                 <label for="name" class="form-label">Your Name</label>
-                <input type="text" id="name" required class="form-input" placeholder="Sami" />
+                <input type="text" id="name" name="name" required autocomplete="name" class="form-input"
+                  placeholder="Enter your full name" aria-describedby="name-error" />
+                <span id="name-error" class="form-error" role="alert"></span>
               </div>
               <div class="form-group">
                 <label for="email" class="form-label">Your Email</label>
-                <input type="email" id="email" required class="form-input" placeholder="sami@example.com" />
+                <input type="email" id="email" name="email" required autocomplete="email" class="form-input"
+                  placeholder="you@domain.com" aria-describedby="email-error" />
+                <span id="email-error" class="form-error" role="alert"></span>
               </div>
               <div class="form-group">
                 <label for="subject" class="form-label">Subject</label>
-                <input type="text" id="subject" required class="form-input"
-                  placeholder="AI Engineering Opportunity / Project Inquiry" />
+                <input type="text" id="subject" name="subject" required class="form-input"
+                  placeholder="AI Engineering Opportunity / Project Inquiry" aria-describedby="subject-error" />
+                <span id="subject-error" class="form-error" role="alert"></span>
               </div>
               <div class="form-group">
                 <label for="message" class="form-label">Message</label>
-                <textarea id="message" required class="form-textarea"
-                  placeholder="Tell me about your project or opportunity..."></textarea>
+                <textarea id="message" name="message" required class="form-textarea"
+                  placeholder="Tell me about your project or opportunity..." aria-describedby="message-error"></textarea>
+                <span id="message-error" class="form-error" role="alert"></span>
               </div>
               <button type="submit" class="btn btn-accent" style="width: 100%;">
                 Send Message
               </button>
+              <div id="form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
             </form>
           </div>
         </div>
@@ -494,13 +530,22 @@
   </main>
 
   <footer class="footer">
-    <div class="container"
-      style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem;">
-      <div>
-        © 2026 Saminathan M
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div>© <span id="copyright-year">2026</span> Saminathan M. All rights reserved.</div>
+        <a href="mailto:saminathan6327@gmail.com" class="footer-link">saminathan6327@gmail.com</a>
       </div>
-      <div>
-      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#home" class="footer-link">Home</a>
+        <a href="#about" class="footer-link">About</a>
+        <a href="#skills" class="footer-link">Skills</a>
+        <a href="#projects" class="footer-link">Projects</a>
+        <a href="#experience" class="footer-link">Experience</a>
+        <a href="#contact" class="footer-link">Contact</a>
+        <a href="./Saminathan_M_Resume.pdf" target="_blank" rel="noopener noreferrer" class="footer-link">Resume</a>
+        <a href="https://github.com/Saminathan6327" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
+        <a href="https://www.linkedin.com/in/sami-nathan6327/" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a>
+      </nav>
     </div>
   </footer>
 

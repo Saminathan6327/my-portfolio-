@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>404 — Page Not Found | Saminathan M</title>
+  <meta name="description"
+    content="The requested page could not be found on Saminathan M's AI &amp; Data Science portfolio." />
+  <meta name="robots" content="noindex, follow" />
+  <meta name="theme-color" content="#09090b" />
+
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png" />
+  <link rel="icon" href="./favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+
+  <style>
+    :root {
+      --bg-primary: #09090b;
+      --bg-card: rgba(24, 24, 27, 0.85);
+      --text-primary: #f4f4f5;
+      --text-secondary: #a1a1aa;
+      --text-muted: #71717a;
+      --accent-primary: #10b981;
+      --accent-primary-hover: #059669;
+      --border-color: rgba(255, 255, 255, 0.1);
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 20px;
+    }
+
+    [data-theme="light"] {
+      --bg-primary: #f8fafc;
+      --bg-card: rgba(255, 255, 255, 0.92);
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --accent-primary: #059669;
+      --accent-primary-hover: #047857;
+      --border-color: rgba(0, 0, 0, 0.1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      overflow-x: clip;
+      max-width: 100%;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      width: 100%;
+      border-bottom: 1px solid var(--border-color);
+      padding: 1rem 1.25rem;
+    }
+
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+      color: var(--text-primary);
+      font-family: var(--font-mono);
+      font-weight: 700;
+      font-size: 0.95rem;
+      white-space: nowrap;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid var(--accent-primary);
+      border-radius: var(--radius-sm);
+      color: var(--accent-primary);
+      flex-shrink: 0;
+    }
+
+    .cursor {
+      color: var(--accent-primary);
+      animation: blink 1s step-end infinite;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 1.25rem;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 600px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: clamp(1.5rem, 5vw, 2.75rem);
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.28);
+    }
+
+    .tag {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent-primary);
+      margin-bottom: 0.75rem;
+    }
+
+    .code {
+      font-family: var(--font-mono);
+      font-size: clamp(3.5rem, 15vw, 6rem);
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: -0.05em;
+      color: var(--accent-primary);
+      margin-bottom: 0.75rem;
+    }
+
+    h1 {
+      font-size: clamp(1.5rem, 5vw, 2.1rem);
+      font-weight: 700;
+      margin-bottom: 0.85rem;
+    }
+
+    p {
+      color: var(--text-secondary);
+      font-size: 0.98rem;
+      margin-bottom: 1.5rem;
+      overflow-wrap: break-word;
+    }
+
+    .terminal-box {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      background: rgba(0, 0, 0, 0.35);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 0.85rem 1rem;
+      margin-bottom: 1.75rem;
+      color: var(--text-secondary);
+      overflow-wrap: anywhere;
+    }
+
+    [data-theme="light"] .terminal-box {
+      background: rgba(15, 23, 42, 0.05);
+    }
+
+    .prompt {
+      color: var(--accent-primary);
+      font-weight: 600;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.7rem 1.35rem;
+      min-height: 44px;
+      border-radius: var(--radius-md);
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-accent {
+      background: var(--accent-primary);
+      color: #000000;
+    }
+
+    .btn-accent:hover {
+      background: var(--accent-primary-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border-color: var(--border-color);
+      color: var(--text-primary);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent-primary);
+      color: var(--accent-primary);
+      transform: translateY(-1px);
+    }
+
+    .btn:focus-visible, .brand:focus-visible, .footer-link:focus-visible {
+      outline: 2px solid var(--accent-primary);
+      outline-offset: 2px;
+    }
+
+    @media (max-width: 480px) {
+      .actions .btn {
+        width: 100%;
+      }
+    }
+
+    footer {
+      border-top: 1px solid var(--border-color);
+      padding: 1.5rem 1.25rem;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .footer-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem 1.25rem;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem 1.15rem;
+    }
+
+    .footer-link {
+      color: var(--text-secondary);
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+
+    .footer-link:hover {
+      color: var(--accent-primary);
+    }
+  </style>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="./" class="brand" id="home-logo" aria-label="Saminathan M — Return to home">
+        <span class="brand-logo" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m12 3-8 4.5v9L12 21l8-4.5v-9L12 3z" />
+            <path d="M12 12 4 7.5" />
+            <path d="M12 12v9" />
+            <path d="M12 12l8-4.5" />
+          </svg>
+        </span>
+        <span>saminathan<span class="cursor">_</span></span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="card" aria-labelledby="not-found-title">
+      <div class="tag">// Error · Route Not Found</div>
+      <div class="code" aria-hidden="true">404</div>
+      <h1 id="not-found-title">This page doesn't exist.</h1>
+      <p>The link you followed may be broken, moved, or mistyped. Head back to the portfolio to explore projects, skills, and experience.</p>
+      <div class="terminal-box">
+        <span class="prompt">saminathan@dev:~$</span> cd <span id="missing-path">/unknown</span><br />
+        <span>bash: cd: <span id="missing-path-echo">/unknown</span>: No such file or directory</span>
+      </div>
+      <div class="actions">
+        <a href="./" class="btn btn-accent" id="home-cta">← Back to Home</a>
+        <a href="mailto:saminathan6327@gmail.com" class="btn btn-outline">Contact by Email</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>© <span id="copyright-year">2026</span> Saminathan M. All rights reserved.</div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="./" class="footer-link" id="footer-home">Home</a>
+        <a href="mailto:saminathan6327@gmail.com" class="footer-link">saminathan6327@gmail.com</a>
+        <a href="https://github.com/Saminathan6327" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
+        <a href="https://www.linkedin.com/in/sami-nathan6327/" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('portfolio-theme');
+        if (stored === 'light' || stored === 'dark') {
+          document.documentElement.setAttribute('data-theme', stored);
+        }
+      } catch (e) {}
+
+      var yearEl = document.getElementById('copyright-year');
+      if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+      var path = window.location.pathname || '/unknown';
+      var p1 = document.getElementById('missing-path');
+      var p2 = document.getElementById('missing-path-echo');
+      if (p1) p1.textContent = path;
+      if (p2) p2.textContent = path;
+
+      // Resolve safe home URL on GitHub Pages subpath vs root/local
+      var baseHome = path.indexOf('/my-portfolio-/') === 0 ? '/my-portfolio-/' : '/';
+      if (window.location.protocol === 'file:') baseHome = './index.html';
+      ['home-logo', 'home-cta', 'footer-home'].forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) el.setAttribute('href', baseHome);
+      });
+    })();
+  </script>
+</body>
+
+</html>
+
