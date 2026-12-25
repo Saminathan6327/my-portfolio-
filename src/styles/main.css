@@ -4,9 +4,7 @@
 :root {
   /* Color Palette - Dark Mode (Default) */
   --bg-primary: #09090b;
-  --bg-secondary: #121215;
   --bg-card: rgba(24, 24, 27, 0.7);
-  --bg-card-hover: rgba(39, 39, 42, 0.8);
   --bg-nav: rgba(9, 9, 11, 0.8);
   --bg-terminal: #0c0c0e;
   
@@ -17,8 +15,6 @@
   --accent-primary: #10b981; /* Emerald green */
   --accent-primary-hover: #059669;
   --accent-secondary: #06b6d4; /* Cyan */
-  --accent-tertiary: #8b5cf6; /* Electric Violet */
-  --accent-glow: rgba(16, 185, 129, 0.25);
   
   --border-color: rgba(255, 255, 255, 0.1);
   --border-color-hover: rgba(16, 185, 129, 0.4);
@@ -36,15 +32,12 @@
   
   --transition-fast: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
   --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  --transition-smooth: 0.5s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 /* Light Theme Overrides */
 [data-theme="light"] {
   --bg-primary: #f8fafc;
-  --bg-secondary: #f1f5f9;
   --bg-card: rgba(255, 255, 255, 0.85);
-  --bg-card-hover: rgba(255, 255, 255, 1);
   --bg-nav: rgba(248, 250, 252, 0.85);
   --bg-terminal: #1e293b;
   
@@ -55,7 +48,6 @@
   --accent-primary: #059669;
   --accent-primary-hover: #047857;
   --accent-secondary: #0891b2;
-  --accent-glow: rgba(5, 150, 105, 0.2);
   
   --border-color: rgba(0, 0, 0, 0.1);
   --border-color-hover: rgba(5, 150, 105, 0.4);
@@ -129,12 +121,6 @@ h1, h2, h3, h4, h5, h6 {
 
 .font-mono {
   font-family: var(--font-mono);
-}
-
-.text-gradient {
-  background: linear-gradient(135deg, var(--text-primary) 0%, var(--accent-primary) 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
 }
 
 .text-accent {

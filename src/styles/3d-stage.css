@@ -10,7 +10,7 @@
   justify-content: center;
 }
 
-/* Reduced Motion & WebGL Unavailable Fallback */
+/* Reduced Motion Fallback */
 .fallback-3d-stage {
   display: none;
   width: 100%;
@@ -20,20 +20,9 @@
   background: radial-gradient(circle at center, rgba(16, 185, 129, 0.15) 0%, rgba(9, 9, 11, 0.95) 70%);
 }
 
-.no-webgl .fallback-3d-stage {
-  display: flex;
-}
-
-.no-webgl .canvas-3d {
-  display: none !important;
-}
-
 @media (prefers-reduced-motion: reduce) {
   .fallback-3d-stage {
     display: flex;
-  }
-  .canvas-3d {
-    display: none !important;
   }
 }
 

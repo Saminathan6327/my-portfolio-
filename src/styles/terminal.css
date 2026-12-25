@@ -45,12 +45,6 @@
 .dot-yellow { background-color: #f59e0b; }
 .dot-green { background-color: #10b981; }
 
-.terminal-title {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  color: var(--text-muted);
-}
-
 .terminal-body {
   flex: 1;
   padding: 1.25rem;
